@@ -33,9 +33,10 @@ Ejemplo:
 
 `private int tipoMotor; //Tipo de motor asignado a cada objeto taxi. 0 = desconocido, 1 = gasolina, 2 = diesel`
 
+
 **`//Constructor: cuando se cree un objeto taxi se ejecutará el código que incluyamos en el constructor`**
 
-**`public Taxi (String valorMatricula, String valorDistrito, int valorTipoMotor)` **
+**`public Taxi (String valorMatricula, String valorDistrito, int valorTipoMotor)`**
 
 **`{`**
 
@@ -48,6 +49,7 @@ Ejemplo:
 **`tipoMotor = valorTipoMotor;`**
 
 **`} //Cierre del constructor`**
+
 
 `//Método para obtener la matrícula del objeto taxi`
 
