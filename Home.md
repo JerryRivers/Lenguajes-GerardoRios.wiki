@@ -21,6 +21,48 @@ El constructor de una clase tiene las siguientes características:
 1. No puede devolver ningún valor (incluyendo void).
 1. Debe declararse público (salvo casos excepcionales) para que pueda ser invocado desde cualquier parte donde se desee crear un objeto de su clase.
 
+Ejemplo:
+
+` public class Taxi { //El nombre de la clase`
+
+`private String ciudad; //Ciudad de cada objeto taxi`
+
+`private String matricula; //Matrícula de cada objeto taxi`
+
+`private String distrito; //Distrito asignado a cada objeto taxi`
+
+`private int tipoMotor; //Tipo de motor asignado a cada objeto taxi. 0 = desconocido, 1 = gasolina, 2 = diesel`
+
+`//Constructor: cuando se cree un objeto taxi se ejecutará el código que incluyamos en el constructor`
+
+`public Taxi (String valorMatricula, String valorDistrito, int valorTipoMotor)` 
+
+`{`
+
+`ciudad = "México D.F.";`
+
+`matricula = valorMatricula;`
+
+`distrito = valorDistrito;`
+
+`tipoMotor = valorTipoMotor;`
+
+`} //Cierre del constructor`
+
+`//Método para obtener la matrícula del objeto taxi`
+
+`public String getMatricula () { return matricula; } //Cierre del método`
+
+`//Método para obtener el distrito del objeto taxi`
+
+`public String getDistrito () { return distrito; } //Cierre del método  `
+
+`//Método para obtener el tipo de motor del objeto taxi`
+
+`public int getTipoMotor () { return tipoMotor; } //Cierre del método`
+
+`} //Cierre de la clase`
+
 ## ¿Qué es la sobrecarga de constructores y para qué nos sirve ?
 
 En java, una clase puede contener dos métodos con el mismo nombre si:
